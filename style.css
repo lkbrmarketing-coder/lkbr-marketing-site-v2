@@ -2350,9 +2350,14 @@ h1, h2, h3, h4 {
 .portfolio-grid {
   max-width: var(--max-width);
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 32px;
+}
+
+.portfolio-grid .video-card {
+  flex: 0 0 calc((100% - 64px) / 3);
 }
 
 .video-card {
@@ -2431,7 +2436,7 @@ h1, h2, h3, h4 {
   .about-strip-img { max-width: 100%; }
   .story-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
   .trust-cards { grid-template-columns: repeat(2, 1fr); }
-  .portfolio-grid { grid-template-columns: repeat(2, 1fr); }
+  .portfolio-grid .video-card { flex-basis: calc((100% - 32px) / 2); }
 }
 
 /* ============================================================
@@ -2511,7 +2516,7 @@ h1, h2, h3, h4 {
   /* Portfolio page */
   .hero-portfolio { height: auto; padding: 60px 20px; }
   .hero-portfolio h1 { font-size: 34px; }
-  .portfolio-grid { grid-template-columns: 1fr; }
+  .portfolio-grid .video-card { flex-basis: 100%; }
   .section-portfolio-cta h2 { font-size: 28px; }
 }
 
