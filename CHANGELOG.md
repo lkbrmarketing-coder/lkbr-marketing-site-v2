@@ -1,3 +1,6 @@
+## December 9, 2026 (custom package)
+- Added the Custom Website package (from $4,000, quoted per project) to the pricing and services pages, with a junk removal sample
+
 ## December 9, 2026 (sample sites)
 - Each package now links to two samples: a service business (your-service-based-*) and junk removal (your-junk-removal-*)
 
