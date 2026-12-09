@@ -1,3 +1,9 @@
+## December 9, 2026
+- New website packages: Starter $500 (1 page), Business $1,500 (up to 5 pages), Growth $2,500 (up to 10 pages), each with a "See a sample site" link
+- Replaced the $49/mo maintenance plan with care plans: Essentials $79, Pro $149, Growth $249 (pricing page #care)
+- Added the pay-monthly option and an add-ons line to the pricing page
+- Updated prices in the FAQ, compare table, services page, about page, home page, contact form options and every footer
+
 ## November 14, 2026
 - Added two new videos to the portfolio page (now 10 total), centered the last grid row, and added lazy loading to all video embeds
 
