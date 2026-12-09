@@ -1,3 +1,6 @@
+## December 9, 2026 (sample sites)
+- Each package now links to two samples: a service business (your-service-based-*) and junk removal (your-junk-removal-*)
+
 ## December 9, 2026
 - New website packages: Starter $500 (1 page), Business $1,500 (up to 5 pages), Growth $2,500 (up to 10 pages), each with a "See a sample site" link
 - Replaced the $49/mo maintenance plan with care plans: Essentials $79, Pro $149, Growth $249 (pricing page #care)
