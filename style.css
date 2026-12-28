@@ -2,9 +2,6 @@
    LKBR Marketing LLC — Main Stylesheet
    ============================================================ */
 
-/* Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&family=Inter:wght@300;400;500;600;700&display=swap');
-
 /* ============================================================
    CSS Custom Properties
    ============================================================ */
@@ -63,6 +60,7 @@ body.nav-open {
 
 img {
   max-width: 100%;
+  height: auto;
   display: block;
 }
 
@@ -539,7 +537,7 @@ h1, h2, h3, h4 {
 .hero-home .hero-bg {
   position: absolute;
   inset: 0;
-  background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=80');
+  background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1600&q=70&auto=format');
   background-size: cover;
   background-position: center;
   z-index: 0;
@@ -2459,6 +2457,7 @@ h1, h2, h3, h4 {
   .hamburger { display: flex; }
 
   /* Hero home */
+  .hero-home .hero-bg { background-image: url('https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=60&auto=format'); }
   .hero-home h1 { font-size: 36px; }
   .hero-home .hero-sub { font-size: 17px; }
   .hero-buttons { flex-direction: column; align-items: center; }
@@ -2532,4 +2531,153 @@ h1, h2, h3, h4 {
   .service-pills { gap: 8px; }
   .pricing-card { padding: 28px 20px; }
   .price-amount { font-size: 44px; }
+}
+
+/* ============================================================
+   SEO pages: home lead line, link cards, work cards, articles
+   ============================================================ */
+.hero-lead {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--cyan);
+  margin-bottom: 16px;
+}
+
+.text-link {
+  color: #0369a1;
+  text-decoration: underline;
+}
+
+.card-links {
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.card-links a {
+  color: #0369a1;
+  text-decoration: underline;
+}
+
+.guide-line {
+  text-align: center;
+  color: var(--muted);
+  max-width: 760px;
+  margin: 32px auto 0;
+  padding: 0 24px;
+}
+
+.section-links {
+  background: var(--light-gray);
+  padding: var(--section-padding);
+}
+
+.link-cards,
+.work-grid {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.link-card,
+.work-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.link-card {
+  display: block;
+  padding: 24px 28px;
+  transition: border-color var(--transition);
+}
+
+.link-card:hover { border-color: var(--cyan-dark); }
+.link-card h3 { color: var(--navy); font-size: 20px; }
+.link-card p { color: var(--muted); }
+
+.work-card img { width: 100%; height: auto; border-bottom: 1px solid var(--border); }
+.work-body { padding: 24px 28px 28px; }
+.work-body h3 { color: var(--navy); font-size: 22px; }
+.work-body p { color: var(--muted); margin-bottom: 14px; }
+
+.work-tag {
+  display: inline-block;
+  background: #e0f7fd;
+  color: #075985;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 20px;
+  padding: 3px 12px;
+  margin-bottom: 10px;
+}
+
+
+.work-body .link-arrow { color: #0369a1; }
+.hero-portfolio .hero-sub { color: rgba(255,255,255,0.82); }
+
+.article-hero {
+  background: var(--navy);
+  padding: 64px 24px 56px;
+}
+
+.article-hero-inner,
+.article {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.article-hero h1 { color: var(--white); font-size: 44px; }
+.article-hero p { color: rgba(255,255,255,0.85); font-size: 19px; line-height: 1.7; margin-top: 8px; }
+.article-hero .btn { margin-top: 24px; }
+
+.crumbs { font-size: 14px; color: rgba(255,255,255,0.7); margin-bottom: 18px; }
+.crumbs a { text-decoration: underline; }
+
+.article { padding: 56px 24px 72px; }
+.article h2 { color: var(--navy); font-size: 30px; margin-top: 44px; }
+.article > h2:first-child { margin-top: 0; }
+.article h3 { color: var(--navy); font-size: 21px; margin-top: 24px; }
+.article p { font-size: 17px; line-height: 1.8; margin-bottom: 16px; }
+.article ul, .article ol { margin: 0 0 20px 24px; font-size: 17px; line-height: 1.75; }
+.article ul { list-style: disc; }
+.article ol { list-style: decimal; }
+.article li { margin-bottom: 8px; }
+.article p a:not(.btn), .article li a, .article td a { color: #0369a1; text-decoration: underline; }
+.article figure { margin: 8px 0 28px; }
+.article figure img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: var(--radius-sm); }
+.article figcaption { font-size: 14px; color: var(--muted); margin-top: 8px; }
+
+.table-scroll { overflow-x: auto; margin: 0 0 24px; }
+.article table { width: 100%; border-collapse: collapse; font-size: 16px; }
+.article th, .article td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--border); }
+.article th { background: var(--light-gray); color: var(--navy); }
+
+.article-cta {
+  background: var(--light-gray);
+  border-left: 4px solid var(--cyan);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 24px 28px;
+  margin-top: 44px;
+}
+
+.article-cta p { margin-bottom: 16px; }
+
+.question-list { list-style: none !important; margin-left: 0 !important; }
+.question-list li { border-bottom: 1px solid var(--border); padding: 16px 0; margin: 0; }
+.question-list a { font-weight: 600; font-size: 18px; }
+.question-list span { display: block; color: var(--muted); font-size: 16px; }
+
+@media (max-width: 768px) {
+  .hero-lead { font-size: 19px; }
+  .link-cards, .work-grid { grid-template-columns: 1fr; }
+  .article-hero { padding: 44px 20px 40px; }
+  .article-hero h1 { font-size: 32px; }
+  .article-hero p { font-size: 17px; }
+  .article { padding: 40px 20px 56px; }
+  .article h2 { font-size: 25px; }
 }

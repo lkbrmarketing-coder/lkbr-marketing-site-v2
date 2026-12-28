@@ -1,1 +1,11 @@
-{"cleanUrls": true, "trailingSlash": false}
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/local-seo",
+      "destination": "/services",
+      "permanent": true
+    }
+  ]
+}

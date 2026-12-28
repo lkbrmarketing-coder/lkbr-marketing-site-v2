@@ -1,3 +1,13 @@
+## December 28, 2026 (SEO audit fixes)
+- Replaced the founder photo with a smaller copy that has no location data, and moved images into /images
+- New titles, descriptions and main headings on every page. One official (canonical) address per page, on www
+- Added business data (schema), social share previews, sitemap.xml, robots.txt and a 404 page. Links now use clean addresses such as /pricing
+- Redirected the old /local-seo address to /services
+- Made details agree with the pricing page: preview in about 48 hours, 1 to 3 rounds of changes, 30 to 90 days of free fixes, live in 7 to 14 days
+- Added pages: junk removal websites, contractor websites, website redesign, care plans, Scottsdale Notary Pros case study, and a questions hub with seven question pages
+- Added a Websites section to the portfolio. Sample sites are labeled as samples
+- When adding a page, also add it to sitemap.xml
+
 ## December 9, 2026 (custom package)
 - Added the Custom Website package (starts at $2,500: Growth plus add-on pages and features, quoted) to the pricing and services pages, with a 25-page junk removal sample
 

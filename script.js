@@ -9,10 +9,9 @@
      Active Nav Link
      ============================================================ */
   function setActiveNav() {
-    const page = window.location.pathname.split('/').pop() || 'index.html';
+    const page = window.location.pathname.replace(/\.html$/, '').replace(/\/$/, '') || '/';
     document.querySelectorAll('.nav-links a').forEach(function (link) {
-      const href = link.getAttribute('href');
-      if (href === page || (page === '' && href === 'index.html')) {
+      if (link.getAttribute('href') === page) {
         link.classList.add('active');
       }
     });
