@@ -6,6 +6,7 @@
 - Made details agree with the pricing page: preview in about 48 hours, 1 to 3 rounds of changes, 30 to 90 days of free fixes, live in 7 to 14 days
 - Added pages: junk removal websites, contractor websites, website redesign, care plans, Scottsdale Notary Pros case study, and a questions hub with seven question pages
 - Added a Websites section to the portfolio. Sample sites are labeled as samples
+- Removed the client testimonials, the count of websites built and an unsourced statistic from the home page. Only publish reviews and numbers that are real
 - When adding a page, also add it to sitemap.xml
 
 ## December 9, 2026 (custom package)
